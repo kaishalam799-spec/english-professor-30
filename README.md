@@ -2,6 +2,7 @@
 
 A 30-day spoken English course for Hindi-speaking beginners: daily 13-step lessons, an AI speaking partner, grammar practice, vocabulary with spaced repetition, pronunciation lab, listening practice, tests and a progress dashboard.
 
+**Install the app:** https://kaishalam799-spec.github.io/english-professor-30/install.html  
 **Open the app:** https://kaishalam799-spec.github.io/english-professor-30/
 
 ## Install on your phone
