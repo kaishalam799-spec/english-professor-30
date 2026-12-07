@@ -11,4 +11,5 @@ A 30-day spoken English course for Hindi-speaking beginners: daily 13-step lesso
 ## Notes
 - Progress is saved on each phone (Profile → Copy makes a backup).
 - Microphone practice works in Chrome (Android/desktop).
-- The full AI professor needs a Claude API key from console.anthropic.com (Profile → AI professor). The key stays on the device. Without a key, every lesson and test still works, with a built-in mistake checker.
+- **No key needed.** The free coach checks every sentence you speak or write (built-in rules for common Indian-English mistakes + the free LanguageTool grammar checker), explains why, gives the rule and a Hindi note, and asks you to repeat. Role-plays, a dictionary with real pronunciation recordings, synonyms and antonyms are included.
+- Optional: a Claude API key (Profile → AI professor) turns on free-flowing AI conversation. The key stays on the device.
